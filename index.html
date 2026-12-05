@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TVLive — a free, ad-free player for your own playlists</title>
+<meta name="description" content="TVLive is a free, ad-free media player. No signup, no ads, no upsell. It ships without any channels or streams — you load your own playlist.">
+<style>
+  :root{
+    --bg:#0d0d10;
+    --panel:#15161b;
+    --line:#26272f;
+    --text:#e8e8ee;
+    --muted:#9a9aa8;
+    --accent:#7c5cff;
+    --accent-2:#a08cff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    padding:0 20px;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:64px 0 80px}
+
+  header{margin-bottom:48px}
+  h1{
+    font-size:34px;
+    line-height:1.2;
+    letter-spacing:-.02em;
+    font-weight:650;
+    margin-bottom:14px;
+  }
+  .sub{color:var(--muted);font-size:17px;max-width:560px}
+
+  .cta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    align-items:center;
+    margin:32px 0 12px;
+  }
+  .btn{
+    display:inline-block;
+    padding:14px 28px;
+    border-radius:10px;
+    background:var(--accent);
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    font-size:16px;
+    border:1px solid transparent;
+    transition:background .15s;
+  }
+  .btn:hover{background:var(--accent-2)}
+  .btn-ghost{
+    background:transparent;
+    color:var(--text);
+    border:1px solid var(--line);
+  }
+  .btn-ghost:hover{background:var(--panel)}
+  .meta{color:var(--muted);font-size:13.5px}
+
+  section{margin-top:44px}
+  h2{
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.1em;
+    color:var(--muted);
+    font-weight:600;
+    margin-bottom:18px;
+  }
+
+  ul.feat{list-style:none}
+  ul.feat li{
+    padding:12px 0;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+  }
+  ul.feat li:last-child{border-bottom:none}
+  ul.feat strong{font-weight:600;flex:0 0 auto}
+  ul.feat span{color:var(--muted)}
+
+  .note{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-left:3px solid var(--accent);
+    border-radius:8px;
+    padding:16px 18px;
+    color:var(--muted);
+    font-size:15px;
+  }
+  .note strong{color:var(--text)}
+
+  dl.faq dt{
+    font-weight:600;
+    margin-top:20px;
+    margin-bottom:4px;
+  }
+  dl.faq dt:first-child{margin-top:0}
+  dl.faq dd{color:var(--muted);font-size:15.5px}
+
+  footer{
+    margin-top:56px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13.5px;
+    line-height:1.7;
+  }
+  footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+  footer a:hover{color:var(--text)}
+  footer .legal{
+    margin-top:14px;
+    font-size:11.5px;
+    line-height:1.6;
+    color:#5f5f6c;
+  }
+
+  @media (max-width:520px){
+    h1{font-size:27px}
+    .wrap{padding:44px 0 60px}
+    .btn{width:100%;text-align:center}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>TVLive</h1>
+    <p class="sub">
+      A free media player for the playlists you already have.
+      No ads, no account, no upsell — and no channels bundled in.
+    </p>
+
+    <div class="cta">
+      <!-- 下载按钮：保持指向网盘，收益在这里产生 -->
+      <a class="btn" href="https://www.up-4ever.net/4ys11gcqljeh" rel="nofollow">Download for Windows / Android</a>
+      <a class="btn btn-ghost" href="#faq">Read the FAQ first</a>
+    </div>
+    <p class="meta">v1.0 · 7.8 MB · free forever</p>
+  </header>
+
+  <section>
+    <h2>What it is</h2>
+    <ul class="feat">
+      <li><strong>Free.</strong><span>No trial, no tier, no "pro" version later.</span></li>
+      <li><strong>No ads.</strong><span>Not a single one inside the app. No banners, no pop-ups, no video ads before playback.</span></li>
+      <li><strong>No signup.</strong><span>Download, open, use. No email, no account.</span></li>
+      <li><strong>Your content, your source.</strong><span>You point it at an M3U playlist or stream URL you already have access to.</span></li>
+      <li><strong>Optional tip jar.</strong><span>If it's useful, you can buy me a coffee. Nothing is locked behind it.</span></li>
+    </ul>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <dl class="faq">
+      <dt>Do I need a playlist to use it?</dt>
+      <dd>Yes. TVLive is a player, not a content service. It opens M3U/M3U8 playlists and direct stream URLs you provide.</dd>
+
+      <dt>Where do I get a playlist?</dt>
+      <dd>That's up to you, and I deliberately don't recommend any. Public broadcasters often publish free streams; many people use their own media server or a service they pay for.</dd>
+
+      <dt>Is it really free? What's the catch?</dt>
+      <dd>No catch. There's a tip link for people who want to support development. Nothing in the app is gated, degraded, or time-limited.</dd>
+
+      <dt>Does it phone home?</dt>
+      <dd>No telemetry, no analytics, no account system.</dd>
+
+      <dt>Which platforms?</dt>
+      <dd>Windows and Android. See the download page for the current build.</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p>
+      Built by one person. <!-- 打赏链接放这里，例如 Buy Me a Coffee / Ko-fi / Patreon -->
+      <a href="#" rel="nofollow">Support development</a> ·
+      <a href="mailto:you@example.com">Contact</a>
+    </p>
+    <p class="legal">
+      TVLive ships without any channel list, stream, or playlist. It is a player only —
+      you supply the sources you have the right to use.
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
